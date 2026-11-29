@@ -188,7 +188,209 @@ footer {
 }
 </style>
 </head>
+<!-- 05 RESEARCH FRAMEWORK GENERATOR -->
 
+<section id="research-framework" style="
+padding:30px;
+margin:25px auto;
+max-width:1100px;
+background:#0b1930;
+color:white;
+border-radius:15px;
+font-family:Arial,sans-serif;">
+
+<h2>05. Research Framework Generator</h2>
+
+<p>
+Develop structured academic research frameworks
+with NEXORA AI.
+</p>
+
+<h3>Scientific Research Project</h3>
+
+<label>Research Title</label>
+<input id="researchTitle" placeholder="Enter research title">
+
+<label>Research Field</label>
+<select id="researchField">
+<option>Geology & Mineralogy</option>
+<option>Physics</option>
+<option>Chemistry</option>
+<option>Biology</option>
+<option>Artificial Intelligence</option>
+<option>Material Science</option>
+<option>History & Culture</option>
+<option>Social Science</option>
+</select>
+
+<label>Academic Level</label>
+<select id="academicLevel">
+<option>Diploma</option>
+<option>Bachelor (S1)</option>
+<option>Master (S2)</option>
+<option>Doctoral (S3)</option>
+</select>
+
+<label>Research Language</label>
+<select id="researchLanguage">
+<option>English</option>
+<option>Indonesia</option>
+<option>Deutsch</option>
+<option>Tetun</option>
+<option>Português</option>
+</select>
+
+<label>Research Objectives</label>
+<textarea id="researchObjectives"
+placeholder="Describe your research objectives"></textarea>
+
+<label>Research Questions</label>
+<textarea id="researchQuestions"
+placeholder="Enter your research questions"></textarea>
+
+<button onclick="generateFramework()">
+GENERATE RESEARCH FRAMEWORK
+</button>
+
+<h3>Generated Research Framework</h3>
+
+<pre id="frameworkOutput"
+style="
+white-space:pre-wrap;
+background:#142b49;
+padding:20px;
+border-radius:10px;
+min-height:150px;">
+Your research framework will appear here.
+</pre>
+
+<button onclick="copyFramework()">
+COPY RESEARCH FRAMEWORK
+</button>
+
+</section>
+
+<style>
+#research-framework input,
+#research-framework select,
+#research-framework textarea {
+width:100%;
+padding:12px;
+margin:8px 0 16px;
+box-sizing:border-box;
+border-radius:7px;
+border:1px solid #456;
+background:#152b45;
+color:white;
+}
+
+#research-framework button {
+padding:14px;
+margin:10px 0;
+width:100%;
+background:#0879cf;
+color:white;
+border:none;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+}
+
+#research-framework button:active {
+background:#04549a;
+}
+</style>
+
+<script>
+function generateFramework() {
+
+const title = document.getElementById("researchTitle").value;
+const field = document.getElementById("researchField").value;
+const level = document.getElementById("academicLevel").value;
+const language = document.getElementById("researchLanguage").value;
+const objectives = document.getElementById("researchObjectives").value;
+const questions = document.getElementById("researchQuestions").value;
+
+if (!title.trim()) {
+alert("Please enter a Research Title.");
+return;
+}
+
+const framework = `
+NEXORA AI GLOBAL
+RESEARCH FRAMEWORK
+
+1. RESEARCH TITLE
+${title}
+
+2. RESEARCH FIELD
+${field}
+
+3. ACADEMIC LEVEL
+${level}
+
+4. RESEARCH LANGUAGE
+${language}
+
+5. ABSTRACT
+To be developed based on the research objectives,
+methodology and findings.
+
+6. BACKGROUND OF RESEARCH
+Develop the scientific and academic background
+of the research topic.
+
+7. PROBLEM STATEMENT
+Identify the central scientific or academic problem.
+
+8. RESEARCH QUESTIONS
+${questions || "To be developed."}
+
+9. RESEARCH OBJECTIVES
+${objectives || "To be developed."}
+
+10. LITERATURE REVIEW
+Review relevant scientific publications
+and previous research.
+
+11. THEORETICAL FRAMEWORK
+Identify relevant theories and scientific concepts.
+
+12. RESEARCH METHODOLOGY
+Define research design, methods, materials
+and data collection procedures.
+
+13. DATA ANALYSIS
+Determine appropriate analytical methods.
+
+14. EXPECTED RESULTS
+Describe the expected scientific contribution.
+
+15. REFERENCES
+Add verified academic references.
+
+--------------------------------
+NEXORA AI GLOBAL
+Beyond Knowledge. Beyond Research.
+Beyond Imagination.
+`;
+
+document.getElementById("frameworkOutput").textContent = framework;
+
+}
+
+function copyFramework() {
+
+const output = document.getElementById("frameworkOutput").textContent;
+
+if (!output.trim()) return;
+
+navigator.clipboard.writeText(output)
+.then(() => alert("Research Framework copied successfully!"))
+.catch(() => alert("Copy unavailable. Please select and copy the text manually."));
+
+}
+</script>
 <body>
 
 <header>
