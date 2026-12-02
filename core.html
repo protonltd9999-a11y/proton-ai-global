@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="NEXORA AI CORE - Central Intelligence and Orchestration System connecting education, research, business, creativity and global innovation.">
+<meta name="description" content="NEXORA AI CORE V2.0 Global Intelligence Command Center">
 
-<title>NEXORA AI CORE | Global Intelligence Center</title>
+<title>NEXORA AI CORE V2.0</title>
 
 <style>
 * {
@@ -15,13 +15,18 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
+:root {
+    --bg: #050d1a;
+    --panel: #10233b;
+    --blue: #55c8ff;
+    --border: #24558b;
+    --text: #d5eaff;
+    --muted: #a7bed5;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background: #050d1a;
+    background: var(--bg);
     color: white;
     line-height: 1.6;
 }
@@ -30,18 +35,18 @@ header {
     text-align: center;
     padding: 35px 15px;
     background: linear-gradient(135deg,#071a35,#123d70);
-    border-bottom: 1px solid #168bd1;
+    border-bottom: 1px solid var(--blue);
 }
 
 header h1 {
-    color: #55c8ff;
-    font-size: clamp(28px,5vw,42px);
+    color: var(--blue);
+    font-size: clamp(27px,5vw,43px);
     letter-spacing: 3px;
 }
 
 header p {
-    color: #b5d9f5;
-    margin-top: 10px;
+    color: #c2e5ff;
+    margin-top: 8px;
 }
 
 nav {
@@ -51,166 +56,243 @@ nav {
     gap: 18px;
     padding: 15px;
     background: #09182b;
-    border-bottom: 1px solid #183b60;
+    border-bottom: 1px solid var(--border);
 }
 
 nav a {
     color: #bde6ff;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 13px;
 }
 
 nav a:hover {
-    color: #55c8ff;
+    color: var(--blue);
 }
 
 .container {
-    max-width: 1150px;
+    max-width: 1200px;
     margin: auto;
-    padding: 25px 18px;
+    padding: 22px 17px;
 }
 
 .hero {
     text-align: center;
-    padding: 48px 22px;
-    background: linear-gradient(135deg,#102b50,#07111f);
-    border: 1px solid #168bd1;
+    padding: 45px 20px;
+    background: linear-gradient(135deg,#102f57,#07111f);
+    border: 1px solid var(--blue);
     border-radius: 18px;
 }
 
 .hero h2 {
-    color: #55c8ff;
-    margin-bottom: 15px;
+    color: var(--blue);
     font-size: 27px;
+    margin-bottom: 12px;
 }
 
 .hero p {
-    line-height: 1.9;
-    color: #c5d8ec;
+    color: var(--text);
     max-width: 800px;
     margin: auto;
 }
 
 .mission {
-    margin-top: 22px;
-    color: #70d7ff;
+    color: var(--blue);
     font-weight: bold;
+    margin-top: 18px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.metric {
+    padding: 20px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.metric h3 {
+    color: var(--blue);
+    font-size: 14px;
+}
+
+.metric p {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 8px;
 }
 
 .section-title {
-    color: #55c8ff;
-    margin: 38px 0 20px;
+    color: var(--blue);
+    margin: 38px 0 18px;
     font-size: 23px;
+}
+
+.search {
+    width: 100%;
+    padding: 15px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    background: #0c2038;
+    color: white;
+    margin-bottom: 20px;
+    font-size: 15px;
 }
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
-    gap: 18px;
+    grid-template-columns: repeat(auto-fit,minmax(235px,1fr));
+    gap: 17px;
 }
 
 .card {
-    background: #10233b;
-    border: 1px solid #24558b;
+    background: var(--panel);
+    border: 1px solid var(--border);
     border-radius: 14px;
-    padding: 24px;
-    transition: transform .2s, border-color .2s;
+    padding: 22px;
+    transition: .25s;
 }
 
 .card:hover {
     transform: translateY(-4px);
-    border-color: #55c8ff;
+    border-color: var(--blue);
 }
 
 .card h3 {
-    color: #55c8ff;
-    margin-bottom: 12px;
-    font-size: 17px;
+    color: var(--blue);
+    font-size: 16px;
+    margin-bottom: 10px;
 }
 
 .card p {
-    color: #b7c9dd;
-    line-height: 1.7;
+    color: var(--muted);
     font-size: 14px;
+    min-height: 65px;
 }
 
 .status {
     display: inline-block;
     margin-top: 15px;
-    padding: 7px 12px;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
     background: #124b3c;
     color: #70f0b5;
-    border-radius: 20px;
-    font-size: 12px;
 }
 
-.info {
-    margin-top: 35px;
-    padding: 25px;
+.planned {
+    background: #493a16;
+    color: #ffe09a;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 13px;
+    color: var(--blue);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.panel {
+    margin-top: 28px;
+    padding: 24px;
     background: #0c2038;
-    border-left: 4px solid #168bd1;
-    border-radius: 10px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
 }
 
-.info h2 {
-    color: #55c8ff;
+.panel h2 {
+    color: var(--blue);
     margin-bottom: 12px;
 }
 
-.info p {
-    color: #c5d8ec;
+.panel p {
+    color: var(--text);
 }
 
-.chat {
-    margin-top: 30px;
-    padding: 28px;
+.language-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.language-list span {
+    padding: 8px 13px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    color: #bde6ff;
+    font-size: 13px;
+}
+
+.system-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #24405c;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.system-row strong {
+    color: #70f0b5;
+}
+
+.assistant {
     text-align: center;
-    background: #10233b;
-    border: 1px solid #24558b;
-    border-radius: 14px;
+    padding: 30px 20px;
 }
 
-.chat h2 {
-    color: #55c8ff;
-    margin-bottom: 12px;
+.assistant h2 {
+    color: var(--blue);
 }
 
-.chat p {
-    color: #b7c9dd;
+.assistant p {
+    color: var(--muted);
+    margin: 10px 0;
 }
 
-.chat input {
-    width: 100%;
-    padding: 14px;
-    margin-top: 18px;
-    border-radius: 8px;
-    border: 1px solid #24558b;
-    background: #07111f;
-    color: white;
-}
-
-.chat button {
+.assistant button {
     padding: 12px 22px;
-    margin-top: 12px;
     background: #078bd0;
     border: none;
     border-radius: 8px;
     color: white;
-    cursor: not-allowed;
+    margin-top: 12px;
 }
 
 footer {
     text-align: center;
     padding: 30px 15px;
-    margin-top: 40px;
     background: #0b192b;
     color: #91abc5;
+    margin-top: 40px;
     font-size: 13px;
 }
 
 footer a {
-    color: #55c8ff;
+    color: var(--blue);
     text-decoration: none;
+}
+
+@media(max-width:600px) {
+    nav {
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 32px 15px;
+    }
+
+    .system-row {
+        font-size: 12px;
+    }
 }
 </style>
 </head>
@@ -219,169 +301,291 @@ footer a {
 
 <header>
     <h1>NEXORA AI CORE</h1>
-    <p>CENTRAL INTELLIGENCE & ORCHESTRATION SYSTEM</p>
-    <p>From Timor to the World</p>
+    <p>GLOBAL INTELLIGENCE COMMAND CENTER</p>
+    <p>Autonomous Multidisciplinary Intelligence Ecosystem</p>
 </header>
 
 <nav>
     <a href="index.html">HOME</a>
-    <a href="#systems">INTELLIGENCE SYSTEMS</a>
-    <a href="#assistant">AI ASSISTANT</a>
-    <a href="research.html">RESEARCH</a>
-    <a href="teacher.html">EDUCATION</a>
+    <a href="#dashboard">DASHBOARD</a>
+    <a href="#engines">AI ENGINES</a>
+    <a href="#orchestrator">ORCHESTRATOR</a>
+    <a href="#languages">LANGUAGES</a>
+    <a href="#security">SECURITY</a>
 </nav>
 
-<div class="container">
+<main class="container">
 
 <section class="hero">
-    <h2>WELCOME TO NEXORA AI CORE</h2>
+    <h2>WELCOME TO NEXORA AI CORE V2.0</h2>
 
     <p>
-        The central intelligence and orchestration platform
-        designed to connect education, scientific research,
-        technology, business, creativity and global innovation
-        within one integrated ecosystem.
+        The central intelligence command center
+        connecting education, scientific research,
+        business, technology, creativity and
+        global innovation.
     </p>
 
     <div class="mission">
-        One Brand • One Ecosystem • Multiple Intelligence Systems
+        ONE BRAND • ONE ECOSYSTEM • MULTIPLE INTELLIGENCE SYSTEMS
     </div>
 </section>
 
-<h2 class="section-title" id="systems">
-    THE EIGHT INTELLIGENCE ENGINES
+<!-- DASHBOARD -->
+
+<h2 class="section-title" id="dashboard">
+    GLOBAL COMMAND DASHBOARD
 </h2>
 
-<div class="grid">
+<div class="dashboard">
 
-    <div class="card">
-        <h3>01. AI INTELLIGENCE ENGINE</h3>
-        <p>
-            Central AI capabilities, intelligent assistance,
-            information processing and future model integration.
-        </p>
-        <span class="status">In Development</span>
+    <div class="metric">
+        <h3>INTELLIGENCE ENGINES</h3>
+        <p>08</p>
     </div>
 
-    <div class="card">
-        <h3>02. AI KNOWLEDGE CENTER</h3>
-        <p>
-            Knowledge management, information organization,
-            documentation and intelligent knowledge discovery.
-        </p>
-        <span class="status">In Development</span>
+    <div class="metric">
+        <h3>CORE VERSION</h3>
+        <p>2.0</p>
     </div>
 
-    <div class="card">
-        <h3>03. AI RESEARCH ENGINE</h3>
-        <p>
-            Scientific research, academic analysis,
-            data interpretation and research development.
-        </p>
-        <span class="status">In Development</span>
+    <div class="metric">
+        <h3>ECOSYSTEM</h3>
+        <p>GLOBAL</p>
     </div>
 
-    <div class="card">
-        <h3>04. AI EDUCATION ENGINE</h3>
-        <p>
-            Intelligent learning support, digital teaching,
-            curriculum development and academic assistance.
-        </p>
-        <span class="status">In Development</span>
-    </div>
-
-    <div class="card">
-        <h3>05. AI LANGUAGE ENGINE</h3>
-        <p>
-            Multilingual communication, translation,
-            language learning and cross-cultural knowledge.
-        </p>
-        <span class="status">In Development</span>
-    </div>
-
-    <div class="card">
-        <h3>06. AI CREATIVE ENGINE</h3>
-        <p>
-            Music, film, digital content, writing,
-            visual creativity and multimedia production.
-        </p>
-        <span class="status">In Development</span>
-    </div>
-
-    <div class="card">
-        <h3>07. AI BUSINESS ENGINE</h3>
-        <p>
-            Business intelligence, digital entrepreneurship,
-            productivity and responsible business innovation.
-        </p>
-        <span class="status">In Development</span>
-    </div>
-
-    <div class="card">
-        <h3>08. AI INTEGRATION ENGINE</h3>
-        <p>
-            Connecting NEXORA modules, managing workflows
-            and coordinating services across the ecosystem.
-        </p>
-        <span class="status">In Development</span>
+    <div class="metric">
+        <h3>PLATFORM</h3>
+        <p>WEB</p>
     </div>
 
 </div>
 
-<section class="info">
-    <h2>THE NEXORA AI VISION</h2>
+<!-- AI ENGINES -->
+
+<h2 class="section-title" id="engines">
+    THE EIGHT INTELLIGENCE ENGINES
+</h2>
+
+<input
+    class="search"
+    type="search"
+    id="moduleSearch"
+    placeholder="Search NEXORA intelligence systems..."
+    aria-label="Search intelligence systems"
+>
+
+<div class="grid" id="moduleGrid">
+
+    <div class="card">
+        <h3>01. AI INTELLIGENCE ENGINE</h3>
+        <p>Central AI capabilities, intelligent assistance and model integration.</p>
+        <span class="status planned">In Development</span>
+    </div>
+
+    <div class="card">
+        <h3>02. AI KNOWLEDGE CENTER</h3>
+        <p>Knowledge management, documentation and information discovery.</p>
+        <span class="status planned">In Development</span>
+    </div>
+
+    <div class="card">
+        <h3>03. AI RESEARCH ENGINE</h3>
+        <p>Scientific research, academic analysis and data interpretation.</p>
+        <span class="status">Module Page Available</span>
+        <br>
+        <a href="research.html">OPEN RESEARCH →</a>
+    </div>
+
+    <div class="card">
+        <h3>04. AI EDUCATION ENGINE</h3>
+        <p>Digital teaching, curriculum development and intelligent learning.</p>
+        <span class="status">Module Page Available</span>
+        <br>
+        <a href="teacher.html">OPEN EDUCATION →</a>
+    </div>
+
+    <div class="card">
+        <h3>05. AI LANGUAGE ENGINE</h3>
+        <p>Multilingual communication, translation and language learning.</p>
+        <span class="status planned">In Development</span>
+    </div>
+
+    <div class="card">
+        <h3>06. AI CREATIVE ENGINE</h3>
+        <p>Music, film, writing, visual creativity and multimedia production.</p>
+        <span class="status planned">In Development</span>
+    </div>
+
+    <div class="card">
+        <h3>07. AI BUSINESS ENGINE</h3>
+        <p>Business intelligence, entrepreneurship and digital innovation.</p>
+        <span class="status planned">In Development</span>
+    </div>
+
+    <div class="card">
+        <h3>08. AI INTEGRATION ENGINE</h3>
+        <p>Module connections, workflow coordination and service integration.</p>
+        <span class="status planned">In Development</span>
+    </div>
+
+</div>
+
+<!-- ORCHESTRATOR -->
+
+<section class="panel" id="orchestrator">
+    <h2>AI TASK ORCHESTRATOR</h2>
 
     <p>
-        NEXORA AI is designed as a multidisciplinary
-        intelligence ecosystem, not merely a chatbot.
-        Its long-term development will combine artificial
-        intelligence, education, scientific research,
-        technology, creativity and human-centered innovation.
+        The planned orchestration layer will coordinate
+        tasks between NEXORA intelligence engines.
+        Future integration will support intelligent
+        workflows and multidisciplinary operations.
+    </p>
+
+    <span class="status planned">Integration Planned</span>
+</section>
+
+<!-- LANGUAGE -->
+
+<section class="panel" id="languages">
+    <h2>NEXORA MULTILINGUAL CENTER</h2>
+
+    <p>
+        Our global language vision supports communication
+        across cultures and international communities.
+    </p>
+
+    <div class="language-list">
+        <span>🇮🇩 Indonesian</span>
+        <span>🇹🇱 Tetun</span>
+        <span>🇩🇪 Deutsch</span>
+        <span>🇬🇧 English</span>
+        <span>🇵🇹 Português</span>
+        <span>🇮🇹 Italiano</span>
+        <span>🇪🇸 Español</span>
+    </div>
+
+    <span class="status planned">Language Integration Planned</span>
+</section>
+
+<!-- SECURITY -->
+
+<section class="panel" id="security">
+    <h2>SECURITY & PRIVACY CENTER</h2>
+
+    <p>
+        NEXORA development prioritizes responsible
+        data handling, privacy protection,
+        secure architecture and human-centered AI.
+    </p>
+
+    <div class="system-row">
+        <span>Privacy Architecture</span>
+        <strong>Planned</strong>
+    </div>
+
+    <div class="system-row">
+        <span>Authentication</span>
+        <strong>Planned</strong>
+    </div>
+
+    <div class="system-row">
+        <span>Security Monitoring</span>
+        <strong>Planned</strong>
+    </div>
+
+</section>
+
+<!-- SYSTEM STATUS -->
+
+<section class="panel">
+    <h2>SYSTEM DEVELOPMENT STATUS</h2>
+
+    <div class="system-row">
+        <span>Frontend Interface</span>
+        <strong>Available</strong>
+    </div>
+
+    <div class="system-row">
+        <span>Module Navigation</span>
+        <strong>Implemented</strong>
+    </div>
+
+    <div class="system-row">
+        <span>AI Backend</span>
+        <strong>Not Connected</strong>
+    </div>
+
+    <div class="system-row">
+        <span>Database Integration</span>
+        <strong>Planned</strong>
+    </div>
+
+    <div class="system-row">
+        <span>AI Orchestration</span>
+        <strong>Planned</strong>
+    </div>
+
+    <p style="margin-top:15px;font-size:12px;color:#91abc5;">
+        Development indicators describe this interface
+        and are not live infrastructure monitoring.
     </p>
 </section>
 
-<section class="info">
-    <h2>HUMAN-CENTERED ARTIFICIAL INTELLIGENCE</h2>
+<!-- ASSISTANT -->
 
-    <p>
-        Technology should serve humanity.
-        NEXORA AI aims to support knowledge,
-        responsible innovation, equal learning opportunities,
-        social development and the dignity of every human person.
-    </p>
-</section>
-
-<section class="chat" id="assistant">
+<section class="panel assistant">
     <h2>NEXORA AI ASSISTANT</h2>
 
     <p>
-        AI interface preview.
-        Live AI connection will be integrated in a future development phase.
+        Intelligent assistant interface preview.
+        Live AI connection requires backend and model integration.
     </p>
-
-    <input
-        type="text"
-        placeholder="AI Assistant interface - Coming Soon"
-        disabled
-    >
 
     <button type="button" disabled>
         AI CONNECTION COMING SOON
     </button>
 </section>
 
-</div>
+</main>
 
 <footer>
-    NEXORA AI DIGITAL GLOBAL CENTER<br>
+    <strong>NEXORA AI DIGITAL GLOBAL CENTER</strong>
+
+    <br>
     GLOBAL INTELLIGENCE • EDUCATION • RESEARCH • INNOVATION
+
     <br><br>
+
     Untuk Kemajuan Diri, Sesama, dan Bangsa.
+
     <br><br>
-    <a href="index.html">Back to NEXORA AI GLOBAL</a>
+
+    <a href="index.html">BACK TO NEXORA AI GLOBAL</a>
+
     <br><br>
+
     © 2026 NEXORA AI GLOBAL
+    <br>
+    Building Intelligence for Humanity
 </footer>
+
+<script>
+const searchInput = document.getElementById("moduleSearch");
+const cards = document.querySelectorAll("#moduleGrid .card");
+
+searchInput.addEventListener("input", function() {
+    const query = this.value.toLowerCase();
+
+    cards.forEach(card => {
+        const content = card.textContent.toLowerCase();
+
+        card.style.display =
+            content.includes(query) ? "" : "none";
+    });
+});
+</script>
 
 </body>
 </html>
