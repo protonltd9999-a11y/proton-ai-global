@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NEXORA MULTIMEDIA CENTER - pusat perencanaan dan pengembangan produksi multimedia.">
+<meta name="theme-color" content="#071426">
+<title>NEXORA MULTIMEDIA CENTER</title>
+<style>
+:root{--bg:#06101f;--panel:#0d1d32;--panel2:#102642;--line:#1c3b5e;--text:#edf5ff;--muted:#a9bdd3;--cyan:#54d9ff;--blue:#4e8dff;--green:#72e0b0;--gold:#ffd27a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#12365a 0,transparent 35%),linear-gradient(150deg,#050b16,#08182b 55%,#071426);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{padding:22px 0 14px;border-bottom:1px solid #23415e;background:#06101fdc;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-weight:800;letter-spacing:1.5px;color:var(--cyan)}.navlinks{display:flex;gap:15px;flex-wrap:wrap;font-size:.9rem;color:var(--muted)}
+.hero{padding:62px 0 38px}.eyebrow{color:var(--cyan);letter-spacing:3px;font-size:.76rem;font-weight:bold}.hero h1{font-size:clamp(2rem,6vw,4rem);line-height:1.08;margin:12px 0}.hero h1 span{color:var(--cyan)}.hero p{max-width:760px;color:var(--muted);font-size:1.05rem}.tagline{font-size:1.1rem;color:#d9eaff!important}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-block;padding:11px 17px;border-radius:9px;border:1px solid var(--cyan);font-weight:bold}.btn.primary{background:linear-gradient(100deg,#167db6,#315fce);border:0}.btn.secondary{background:#0b1c30}
+section{padding:30px 0}.section-title{font-size:1.55rem;margin:0 0 8px}.section-sub{color:var(--muted);margin:0 0 20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}.card{background:linear-gradient(145deg,#10243b,#0a192b);border:1px solid var(--line);border-radius:15px;padding:19px;box-shadow:0 12px 30px #0003}.card h3{margin:8px 0;color:#eaf6ff}.card p{color:var(--muted);font-size:.93rem;margin:8px 0 14px}.symbol{font-size:1.6rem}.status{display:inline-block;font-size:.72rem;padding:4px 9px;border-radius:30px;background:#26364a;color:#d5e2f0;border:1px solid #425873}.status.ready{color:var(--green);border-color:#286d59;background:#102d2a}.status.plan{color:var(--gold);border-color:#70582c;background:#302716}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.metric{padding:16px;border:1px solid var(--line);border-radius:12px;background:#0b1b2e}.metric strong{display:block;font-size:1.25rem;color:var(--cyan)}.metric span{font-size:.85rem;color:var(--muted)}
+.steps{counter-reset:step;display:grid;gap:10px}.step{display:flex;gap:13px;align-items:flex-start;padding:13px;border-bottom:1px solid var(--line)}.step:before{counter-increment:step;content:counter(step);display:grid;place-items:center;min-width:30px;height:30px;border-radius:50%;background:#173e61;color:var(--cyan);font-weight:bold}
+.note{border-left:3px solid var(--cyan);padding:13px 16px;background:#0c2035;border-radius:0 10px 10px 0;color:#d6e7f8}
+footer{margin-top:35px;padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+@media(max-width:600px){.hero{padding:42px 0 25px}.navlinks{gap:10px}.card{padding:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="index.html">NEXORA AI GLOBAL</a>
+  <nav class="navlinks" aria-label="Navigasi utama">
+    <a href="#modules">Modul</a><a href="#roadmap">Roadmap</a><a href="#principles">Prinsip</a><a href="core.html">AI Core</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+<section class="hero">
+  <div class="eyebrow">FLAGSHIP DEVELOPMENT • PHASE 01</div>
+  <h1>NEXORA <span>MULTIMEDIA</span><br>CENTER</h1>
+  <p class="tagline">One Creative Ecosystem. Multiple Media Possibilities.</p>
+  <p>Pusat perencanaan dan pengembangan produksi multimedia NEXORA: musik, seni digital, film, video pendek, konten media sosial, produk digital, dan alur kerja distribusi.</p>
+  <div class="actions">
+    <a class="btn primary" href="#modules">Jelajahi Modul</a>
+    <a class="btn secondary" href="index.html">Kembali ke NEXORA GLOBAL</a>
+  </div>
+</section>
+
+<section aria-label="Status proyek">
+  <h2 class="section-title">Dashboard Pengembangan</h2>
+  <p class="section-sub">Status awal halaman pusat multimedia. Status ini bukan klaim bahwa mesin produksi otomatis sudah aktif.</p>
+  <div class="metrics">
+    <div class="metric"><strong>V1.0</strong><span>Versi halaman pusat</span></div>
+    <div class="metric"><strong>12 Minggu</strong><span>Target rencana pengembangan</span></div>
+    <div class="metric"><strong>Free First</strong><span>Prioritas biaya rendah</span></div>
+    <div class="metric"><strong>Android</strong><span>Perangkat awal pengembangan</span></div>
+  </div>
+</section>
+
+<section id="modules">
+  <h2 class="section-title">Enam Area Utama</h2>
+  <p class="section-sub">Kartu berikut adalah peta modul. Setiap modul akan dibangun dan diuji bertahap.</p>
+  <div class="grid">
+    <article class="card"><div class="symbol">♫</div><span class="status plan">Tahap berikutnya</span><h3>Music Studio</h3><p>Perencanaan lagu, lirik, prompt musik, pengaturan vokal, aransemen, dan pengelolaan hasil audio.</p></article>
+    <article class="card"><div class="symbol">✦</div><span class="status plan">Tahap berikutnya</span><h3>Digital Art Studio</h3><p>Konsep visual, ilustrasi, desain grafis, sampul, poster, dan aset kreatif multimedia.</p></article>
+    <article class="card"><div class="symbol">▣</div><span class="status plan">Tahap berikutnya</span><h3>Film Studio</h3><p>Pengembangan ide, naskah, storyboard, karakter, adegan, video pendek, dan film multibahasa.</p></article>
+    <article class="card"><div class="symbol">▶</div><span class="status plan">Tahap berikutnya</span><h3>Content Studio</h3><p>Perencanaan dan penyusunan konten untuk YouTube, Facebook, Instagram, TikTok, Pinterest, dan Discord.</p></article>
+    <article class="card"><div class="symbol">◇</div><span class="status plan">Tahap berikutnya</span><h3>Digital Products & Affiliate</h3><p>Persiapan produk digital dan situs rekomendasi/afiliasi dengan informasi yang transparan.</p></article>
+    <article class="card"><div class="symbol">⟳</div><span class="status plan">Tahap berikutnya</span><h3>Workflow Automation</h3><p>Rancangan alur kerja untuk penamaan file, kalender konten, dokumentasi, dan distribusi yang tetap memerlukan izin pengguna.</p></article>
+  </div>
+</section>
+
+<section id="roadmap">
+  <h2 class="section-title">Roadmap 12 Minggu</h2>
+  <p class="section-sub">Target kerja bertahap; jadwal dapat disesuaikan dengan koneksi internet, waktu, dan perangkat.</p>
+  <div class="card steps">
+    <div class="step"><div><strong>Minggu 1–2 · Fondasi</strong><br><span style="color:var(--muted)">Struktur halaman, navigasi, dokumentasi, dan standar penyimpanan proyek.</span></div></div>
+    <div class="step"><div><strong>Minggu 3–4 · Music Studio</strong><br><span style="color:var(--muted)">Alur kerja musik, prompt, lirik, pengaturan vokal, dan pencatatan hasil uji.</span></div></div>
+    <div class="step"><div><strong>Minggu 5–6 · Digital Art</strong><br><span style="color:var(--muted)">Alur konsep visual dan pembuatan aset kreatif.</span></div></div>
+    <div class="step"><div><strong>Minggu 7–8 · Film Studio</strong><br><span style="color:var(--muted)">Naskah, storyboard, konsistensi adegan, dan uji produksi video pendek.</span></div></div>
+    <div class="step"><div><strong>Minggu 9–10 · Content & Distribution</strong><br><span style="color:var(--muted)">Format konten lintas platform, jadwal publikasi, dan evaluasi.</span></div></div>
+    <div class="step"><div><strong>Minggu 11–12 · Integrasi & Evaluasi</strong><br><span style="color:var(--muted)">Uji alur kerja, dokumentasi, perbaikan, dan rencana tahap berikutnya.</span></div></div>
+  </div>
+</section>
+
+<section id="principles">
+  <h2 class="section-title">Prinsip Pengembangan</h2>
+  <div class="grid">
+    <div class="card"><h3>Free First</h3><p>Mulai dengan alat dan layanan gratis. Tidak mengaktifkan layanan berbayar tanpa persetujuan dan pemeriksaan biaya.</p></div>
+    <div class="card"><h3>Build Step by Step</h3><p>Satu modul diselesaikan dan diuji sebelum memperluas cakupan.</p></div>
+    <div class="card"><h3>Protect Existing Work</h3><p>File lama seperti index.html, core.html, teacher.html, research.html, dan research-assistant.html tetap dipertahankan.</p></div>
+    <div class="card"><h3>Human-Controlled</h3><p>Publikasi, penggunaan aset, dan tindakan yang berdampak pada akun tetap berada di bawah kendali pengguna.</p></div>
+  </div>
+  <p class="note">Catatan: halaman ini adalah dashboard dan peta pengembangan. Fitur produksi audio/video otomatis, pengeditan massal, integrasi API, serta publikasi otomatis belum dinyatakan aktif. Fitur tersebut harus dibangun, diuji, dan diperiksa kebutuhan biayanya terlebih dahulu.</p>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <strong>NEXORA MULTIMEDIA CENTER</strong><br>
+  Part of NEXORA AI GLOBAL · Beyond Knowledge. Beyond Research. Beyond Imagination.<br>
+  <span>Development concept V1.0 · Free First · Modular · Human-centered</span>
+</div></footer>
+</body>
+</html>
